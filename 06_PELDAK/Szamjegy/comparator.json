@@ -1,0 +1,7 @@
+{
+  "challenge_module": "Kihivas",
+  "solution_module": "Megoldas",
+  "theorem_names": ["Szamjegy.egy_hiba"],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

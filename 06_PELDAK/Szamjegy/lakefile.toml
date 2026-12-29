@@ -1,0 +1,27 @@
+name = "Szamjegy"
+version = "1.0.0"
+description = "Bankszámlaszám és IBAN ellenőrzése, bizonyítással"
+defaultTargets = ["Szamjegy", "szamjegy"]
+testDriver = "proba"
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "Szamjegy"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Megoldas"
+
+# Csak az állítást tartalmazza, ezért van benne `sorry`.
+[[lean_lib]]
+name = "Kihivas"
+
+[[lean_exe]]
+name = "szamjegy"
+root = "Main"
+
+[[lean_exe]]
+name = "proba"
+root = "Proba"

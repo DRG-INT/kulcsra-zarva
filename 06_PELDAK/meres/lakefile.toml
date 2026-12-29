@@ -1,0 +1,14 @@
+name = "meres"
+defaultTargets = ["szita", "collatz", "masolas"]
+
+[[lean_exe]]
+name = "szita"
+root = "Szita"
+
+[[lean_exe]]
+name = "collatz"
+root = "Collatz"
+
+[[lean_exe]]
+name = "masolas"
+root = "Masolas"
